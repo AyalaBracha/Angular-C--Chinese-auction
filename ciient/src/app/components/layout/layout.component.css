@@ -1,0 +1,9 @@
+p-tabMenu{
+    position: fixed;
+    top: 0;
+   width: 100%;
+    z-index: 1000;
+}
+.layout{
+   margin-top:  50px;
+}

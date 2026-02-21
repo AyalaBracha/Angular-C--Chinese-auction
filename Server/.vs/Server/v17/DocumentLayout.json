@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\controllers\\giftusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\controllers\\giftusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\entities\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\entities\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\entities\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\entities\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\entities\\giftuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\entities\\giftuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\entities\\giftchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\entities\\giftchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\AppData\\Local\\Temp\\.vsdbgsrc\\ca03f44e697c889046b52aa8551bc93526a3fb41d168a2f07085417af963c93a\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|c:\\users\\user\\desktop\\server\\server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99B6C450-CE70-4B3F-9F40-B711CC1D97CB}|Server\\Server.csproj|solutionrelative:server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 203,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Donor.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\Donor.cs",
+              "RelativeDocumentMoniker": "Server\\Entities\\Donor.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\Donor.cs",
+              "RelativeToolTip": "Server\\Entities\\Donor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T19:40:31.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Server\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAwwCYAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T21:47:01.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GiftUser.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\GiftUser.cs",
+              "RelativeDocumentMoniker": "Server\\Entities\\GiftUser.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\GiftUser.cs",
+              "RelativeToolTip": "Server\\Entities\\GiftUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T15:13:18.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GiftUserController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\GiftUserController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\GiftUserController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\GiftUserController.cs",
+              "RelativeToolTip": "Server\\Controllers\\GiftUserController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwDcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T21:46:56.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\appsettings.json",
+              "RelativeToolTip": "Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-12T12:45:06.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\Gift.cs",
+              "RelativeDocumentMoniker": "Server\\Entities\\Gift.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\Gift.cs",
+              "RelativeToolTip": "Server\\Entities\\Gift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T15:13:08.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Server\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\User.cs",
+              "RelativeToolTip": "Server\\Entities\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T17:26:57.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GiftController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\GiftController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\GiftController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\GiftController.cs",
+              "RelativeToolTip": "Server\\Controllers\\GiftController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T16:51:44.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DonorController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\DonorController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\DonorController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Controllers\\DonorController.cs",
+              "RelativeToolTip": "Server\\Controllers\\DonorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T21:47:12.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\DataBase.cs",
+              "RelativeDocumentMoniker": "Server\\DataBase.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\DataBase.cs",
+              "RelativeToolTip": "Server\\DataBase.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAUwGgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T13:23:18.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GiftChart.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\GiftChart.cs",
+              "RelativeDocumentMoniker": "Server\\Entities\\GiftChart.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Entities\\GiftChart.cs",
+              "RelativeToolTip": "Server\\Entities\\GiftChart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T14:27:55.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Server.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Server.csproj",
+              "RelativeDocumentMoniker": "Server\\Server.csproj",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Server.csproj",
+              "RelativeToolTip": "Server\\Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-24T12:11:26.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\AppData\\Local\\Temp\\.vsdbgsrc\\ca03f44e697c889046b52aa8551bc93526a3fb41d168a2f07085417af963c93a\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\ca03f44e697c889046b52aa8551bc93526a3fb41d168a2f07085417af963c93a\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\AppData\\Local\\Temp\\.vsdbgsrc\\ca03f44e697c889046b52aa8551bc93526a3fb41d168a2f07085417af963c93a\\Program.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\ca03f44e697c889046b52aa8551bc93526a3fb41d168a2f07085417af963c93a\\Program.cs [Read Only]",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAtwAsAAABGAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T13:36:58.501Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T12:12:42.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Server\\Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Server\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Server\\Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Server\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-24T12:13:39.994Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 5,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

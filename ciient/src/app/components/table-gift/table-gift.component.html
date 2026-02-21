@@ -1,0 +1,260 @@
+@if(flagManager==1){
+<div class="card">
+    <p-toast />
+    <p-toolbar styleClass="mb-4 gap-2">
+        <ng-template pTemplate="left">
+            @if(gifts!=null&&gifts[0].lucky==null){
+            <p-button
+                severity="success" 
+                label="New" 
+                icon="pi pi-plus" 
+                class="mr-2" 
+                (click)="openNew()" />
+         
+            <!-- <p-button
+                severity="danger" 
+                label="Delete" 
+                icon="pi pi-trash" 
+                (onClick)="deleteSelectedgifts()" 
+                [disabled]="!selectedgifts || !selectedgifts.length" /> -->
+                <p-button icon="pi pi-trophy"label="Lattory" severity="success" (click)="lattoryGifts()" />   }
+        </ng-template>
+
+        <!-- <ng-template pTemplate="right">
+            <p-fileUpload 
+                mode="basic" 
+                accept="image/*" 
+                [maxFileSize]="1000000" 
+                label="Import" 
+                chooseLabel="Import" 
+                class="mr-2 inline-block" />
+            <p-button
+                severity="help" 
+                label="Export" 
+                icon="pi pi-upload" />
+        </ng-template> -->
+    </p-toolbar>
+
+    <p-table
+        #dt
+        [value]="gifts"
+        [rows]="10"
+        [paginator]="true"
+        [globalFilterFields]="['name', 'country.name', 'representative.name', 'status']"
+        [tableStyle]="{ 'min-width': '75rem' }"
+        [(selection)]="selectedGifts"
+        [rowHover]="true"
+        dataKey="id"
+        currentPageReportTemplate="Showing {first} to {last} of {totalRecords} entries"
+        [showCurrentPageReport]="true"
+    >
+        <ng-template pTemplate="caption">
+            <div class="flex align-items-center justify-content-between">
+                <h5 class="m-0">Manage Products</h5>
+                <span class="p-input-icon-left">
+                    <i class="pi pi-search"></i>
+                    <!-- <input 
+                        pInputText 
+                        type="text" 
+                        (input)="dt.filterGlobal($event.target.value, 'contains')" 
+                        placeholder="Search..." /> -->
+                </span>
+            </div>
+        </ng-template>
+        <ng-template pTemplate="header">
+            <tr>
+                <th pSortableColumn="name" style="min-width:15rem">
+                    Name <p-sortIcon field="name" />
+                </th>
+                <th style="min-width:15rem">
+                    Image
+                </th>
+                <th pSortableColumn="price" style="min-width:15rem">
+                    Price <p-sortIcon field="price" />
+                </th>
+                <th pSortableColumn="donor" style="min-width:15rem">
+                    Donor <p-sortIcon field="donor" />
+                </th>
+                
+               
+                <th pSortableColumn="lattory" style="min-width:10rem">
+                    <!-- @if(gifts[0].lucky==null){}
+                    @else{lattory} -->
+                     <p-sortIcon field="lattory" />
+                </th>
+                
+                <!-- <th pSortableColumn="rating">
+                    Reviews <p-sortIcon field="rating" />
+                </th>
+                <th pSortableColumn="inventoryStatus" style="min-width:10rem">
+                    Status <p-sortIcon field="inventoryStatus" /> -->
+                <!-- </th> -->
+               
+            </tr>
+        </ng-template>
+        <ng-template pTemplate="body" let-gift>
+            <tr>
+                
+                <td>
+                    {{ gift.name}}
+                </td>
+                <td>
+                <img 
+                    [src]="'picture/' + gift.image" 
+                    [alt]="gift.name" 
+                    width="50" 
+                    class="shadow-4" />
+                </td>
+                <td>
+                    {{ gift.price | currency : 'USD' }}
+                </td>
+                <td>
+                    {{ gift.donor }}
+                </td>
+                <!-- <td>
+                    <p-rating 
+                        [(ngModel)]="product.rating" 
+                        [readonly]="true" 
+                        [cancel]="false" />
+                </td> -->
+                <!-- <td>
+                    <p-tag 
+                        [value]="product.inventoryStatus" 
+                        [severity]="getSeverity(product.inventoryStatus)" />
+                </td> -->
+           @if(gift.lucky==null||gift.lucky.firstName==""){
+                <td>
+                    <p-button 
+                        icon="pi pi-pencil" 
+                        class="mr-2" 
+                        [rounded]="true" 
+                        [outlined]="true" 
+                        severity="success" 
+                        (click)="editGift(gift)" />
+                    <p-button 
+                        icon="pi pi-trash" 
+                        severity="danger" 
+                        [rounded]="true" 
+                        [outlined]="true" 
+                        (click)="deleteGift(gift)" />
+                    <!-- <p-button icon="pi pi-trophy" severity="danger" [rounded]="true" [outlined]="true" (click)="lattory(gift)" /> -->
+                    
+                </td>}
+                @if(gift.lucky!=null){
+                    <!-- @if(gift.lucky.firstName!=null){ -->
+                    <td>{{gift.lucky.firstName}}</td>}
+                    <!-- @else{
+                        <td>{{defult}}</td>
+                    }} -->
+            </tr>
+        </ng-template>
+        <ng-template pTemplate="summary">
+            <div class="flex align-items-center justify-content-between">
+                In total there are {{ gifts ? gifts.length : 0 }} gifts.
+            </div>
+        </ng-template>
+    </p-table>
+
+    <p-dialog 
+        [(visible)]="giftDialog" 
+        [style]="{ width: '450px' }" 
+        header="Product Details" 
+        [modal]="true" 
+        styleClass="p-fluid">
+            <ng-template pTemplate="content">
+                <img 
+                    [src]="'picture/' + gift.image" 
+                    [alt]="gift.image" 
+                    class="block m-auto pb-3" 
+                    *ngIf="gift.image" />
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input 
+                        type="text" 
+                        pInputText 
+                        id="name" 
+                        [(ngModel)]="gift.name" 
+                        required 
+                        autofocus />
+                    <small class="p-error" *ngIf="submitted && !gift.name">
+                        Name is required.
+                    </small>
+                    <small class="p-error" *ngIf="submitted && flagunique">
+                        Name is unique.
+                    </small>
+                </div>
+                <div class="field">
+                    <label for="donor">donor</label>
+                    <p-dropdown 
+                        [(ngModel)]="gift.donor" 
+                        inputId="donor" 
+                        [options]="statuses"
+                        >
+                            <ng-template let-option >
+                                <p-tag 
+                                [value]="option" 
+                                     /> 
+                            </ng-template>
+                    </p-dropdown>
+                    <small class="p-error" *ngIf="submitted && !gift.donor">
+                        donor is required.
+                    </small>
+                </div>
+                <div class="field">
+                    <label for="image">image</label>
+                    <input 
+                        type="text" 
+                        pInputText 
+                        id="image" 
+                        [(ngModel)]="gift.image" 
+                        required 
+                        autofocus />
+                    <small class="p-error" *ngIf="submitted && !gift.image">
+                        image is required.
+                    </small>
+                </div>
+                
+
+              
+
+
+                
+
+                <div class="formgrid grid">
+                    <div class="field col">
+                        <label for="price">Price</label>
+                        <p-inputNumber 
+                            id="price" 
+                            [(ngModel)]="gift.price" 
+                            mode="currency" 
+                            currency="USD" 
+                            locale="en-US" />
+                            <small class="p-error" *ngIf="submitted && !gift.price">
+                                price is required.
+                            </small>
+                    </div>
+                   
+                </div>
+                
+            </ng-template>
+
+            <ng-template pTemplate="footer">
+                <p-button 
+                    label="Cancel" 
+                    icon="pi pi-times" 
+                    [text]="true" 
+                    (click)="hideDialog()" />
+                <p-button
+                    label="Save" 
+                    icon="pi pi-check" 
+                    [text]="true" 
+                    (click)="saveGift()" />
+            </ng-template>
+    </p-dialog>
+
+    <p-confirmDialog [style]="{ width: '450px' }" />
+</div>}
+@else{
+    <h1>YOU ARE NOT THE DONOR</h1>
+}
+<router-outlet></router-outlet>

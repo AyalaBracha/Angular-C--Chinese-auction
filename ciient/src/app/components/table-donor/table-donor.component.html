@@ -1,0 +1,225 @@
+
+@if(flagManager==1){
+<p-toolbar styleClass="mb-4 gap-2">
+        <ng-template pTemplate="right">
+                <p-button
+                severity="success" 
+                label="New" 
+                icon="pi pi-plus" 
+                class="mr-2" 
+                (click)="openNew()" />
+        </ng-template>
+    </p-toolbar>
+
+<div class="card">
+    <p-toast />
+    <ng-template pTemplate="left">
+        
+       
+    </ng-template>
+    <p-table [value]="donors" dataKey="id" [tableStyle]="{ 'min-width': '60rem' }" [expandedRowKeys]="expandedRows" (onRowExpand)="onRowExpand($event)" (onRowCollapse)="onRowCollapse($event)">
+        <ng-template pTemplate="caption">
+            <div class="flex align-items-center justify-content-between">
+                <h5 class="m-0">Manage Donors</h5>
+                <span class="p-input-icon-left">
+                    <i class="pi pi-search"></i>
+                  
+                </span>
+            </div>
+        </ng-template>
+        <ng-template pTemplate="header">
+            <tr>
+                <th style="width: 5rem"></th>
+                <th pSortableColumn="id">Id <p-sortIcon field="id" /></th>
+                
+                <th pSortableColumn="firstName">FirstName <p-sortIcon field="FirstName" /></th>
+                <th pSortableColumn="lastName">LastName  <p-sortIcon field="LastName" /></th>
+                <th pSortableColumn="adress">Adress <p-sortIcon field="adress" /></th>
+                <th pSortableColumn="tz">TZ <p-sortIcon field="tz"/></th>
+            </tr>
+        </ng-template>
+        <ng-template pTemplate="body" let-donor let-expanded="expanded" >
+            <tr>
+                <td>
+                    <p-button type="button" pRipple [pRowToggler]="donor" [text]="true" [rounded]="true" [plain]="true" [icon]="expanded ? 'pi pi-chevron-down' : 'pi pi-chevron-right'"(click)="sortGift(donor.firstName)" />
+                </td>
+                <td>{{ donor.id }}</td>
+                <td>{{ donor.firstName }}</td>
+                <td>{{ donor.lastName }}</td>
+                <td>{{ donor.adress }}</td>
+                <!-- <td><img [src]="'https://primefaces.org/cdn/primeng/images/demo/donor/' + donor.image" [alt]="donor.name" width="50" class="shadow-4" /></td> -->
+                <!-- <td>{{ donor.price | currency : 'USD' }}</td> -->
+                <td>{{ donor.tz }}</td>
+                <td>
+                    <p-button 
+                        icon="pi pi-pencil" 
+                        class="mr-2" 
+                        [rounded]="true" 
+                        [outlined]="true" 
+                        severity="success" 
+                        (click)="editDonor(donor)" />
+                    <!-- <p-button 
+                        icon="pi pi-trash" 
+                        severity="danger" 
+                        [rounded]="true" 
+                        [outlined]="true" 
+                        (click)="deleteDonor(donor)" /> -->
+                   
+                    
+                </td>
+                <!-- <td><p-rating [ngModel]="donor.adress" [readonly]="true" [cancel]="false" /></td> -->
+                <!-- <td>
+                    <p-tag [value]="donor.tz" [severity]="getSeverity(donor.inventoryStatus)" />
+                </td> -->
+            </tr>
+        </ng-template>
+        <ng-template pTemplate="rowexpansion" let-gift let-donor>
+            <tr>
+                <td colspan="7">
+                    <div class="p-3">
+                        <p-table [value]="donor.gifts" dataKey="id">
+                            
+                            <ng-template pTemplate="header">
+                                <tr>
+                                    <th pSortableColumn="id">Id <p-sortIcon field="id" /></th>
+                                    <th pSortableColumn="name">Name <p-sortIcon field="name" /></th>
+                                    <th pSortableColumn="donor">Donor <p-sortIcon field="donor" /></th>
+                                    <th pSortableColumn="price">Price <p-sortIcon field="price" /></th>
+                                    <th pSortableColumn="image">Image <p-sortIcon field="image" /></th>
+                                    <th style="width: 4rem"></th>
+                                </tr>
+                            </ng-template>
+                            <ng-template pTemplate="body" let-gift>
+                                <tr>
+                                    <td>{{ gift.id }}</td>
+                                    <td>{{ gift.name }}</td>
+                                    <td>{{ gift.donor }}</td>
+                                    <td>{{ gift.price}}</td>
+                                    <td>
+                                    <img 
+                                [src]="'picture/' + gift.image" 
+                                [alt]="gift.name" 
+                                width="50" 
+                                class="shadow-4" /></td>
+                                    <td>
+                                        <!-- <p-tag [value]="order.status" [severity]="getStatusSeverity(order.status)" /> -->
+                                    </td>
+                                    <!-- <td><p-button type="button" icon="pi pi-search" /></td> -->
+                                </tr>
+                            </ng-template>
+                            <ng-template pTemplate="emptymessage">
+                                <tr>
+                                    <td colspan="6">There are no gifts for this donor yet.</td>
+                                </tr>
+                            </ng-template>
+                        </p-table>
+                    </div>
+                </td>
+            </tr>
+        </ng-template>
+    </p-table>
+    <p-dialog 
+        [(visible)]="donorDialog" 
+        [style]="{ width: '450px' }" 
+        header="Product Details" 
+        [modal]="true" 
+        styleClass="p-fluid">
+            <ng-template pTemplate="content">
+                <!-- <img 
+                    [src]="'picture/' + gift.image" 
+                    [alt]="gift.image" 
+                    class="block m-auto pb-3" 
+                    *ngIf="gift.image" /> -->
+                <div class="field">
+                    <label for="firstName">FirstName</label>
+                    <input 
+                        type="text" 
+                        pInputText 
+                        id="firstName" 
+                        [(ngModel)]="donor.firstName" 
+                        required 
+                        autofocus />
+                    <small class="p-error" *ngIf="submitted && !donor.firstName">
+                        FirstName is required.
+                    </small>
+                </div>
+                <div class="field">
+                    <label for="lastName">LastName</label>
+                    <input 
+                        type="text" 
+                        pInputText 
+                        id="lastName" 
+                        [(ngModel)]="donor.lastName" 
+                        required 
+                        autofocus />
+                    <small class="p-error" *ngIf="submitted && !donor.lastName">
+                        LastName is required.
+                    </small>
+                </div>
+                <div class="field">
+                    <label for="adress">Adress</label>
+                    <input 
+                        type="text" 
+                        pInputText 
+                        id="adress" 
+                        [(ngModel)]="donor.adress" 
+                        required 
+                        autofocus />
+                    <small class="p-error" *ngIf="submitted && !donor.adress">
+                        Adress is required.
+                    </small>
+                </div>
+                <div class="field">
+                    <label for="tz">Tz</label>
+                    <input 
+                        type="text" 
+                        pInputText 
+                        id="tz" 
+                        [(ngModel)]="donor.tz" 
+                        required 
+                        autofocus />
+                    <small class="p-error" *ngIf="submitted && !donor.tz">
+                        Tz is required.
+                    </small>
+                </div>
+                <!-- <div class="formgrid grid">
+                    <div class="field col">
+                        <label for="price">Price</label>
+                        <p-inputNumber 
+                            id="price" 
+                            [(ngModel)]="donor.price" 
+                            mode="currency" 
+                            currency="USD" 
+                            locale="en-US" />
+                    </div> -->
+                    <!-- <div class="field col">
+                        <label for="quantity">Quantity</label>
+                        <p-inputNumber 
+                            id="quantity" 
+                            [(ngModel)]="gift.quantity" />
+                    </div> -->
+                <!-- </div> -->
+            </ng-template>
+
+            <ng-template pTemplate="footer">
+                <p-button 
+                    label="Cancel" 
+                    icon="pi pi-times" 
+                    [text]="true" 
+                    (click)="hideDialog()" />
+                <p-button
+                    label="Save" 
+                    icon="pi pi-check" 
+                    [text]="true" 
+                    (click)="saveDonor()" />
+            </ng-template>
+    </p-dialog>
+
+    <p-confirmDialog [style]="{ width: '450px' }" />
+</div>}
+@else{
+    <h1>YOU ARE NOT THE MANAGER</h1>
+}
+<router-outlet></router-outlet>
+
+

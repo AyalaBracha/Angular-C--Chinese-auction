@@ -1,0 +1,78 @@
+
+    <form [formGroup]="frmUser">
+        
+        <br/>
+        <br/>
+        <br/>
+        <h2 class="card flex justify-content-center">Personal details</h2>
+        <br/>
+        <br/>
+        <div class="card flex justify-content-center">
+            <p-floatLabel>
+                <input pInputText id="firstName" [(ngModel)]="value" formControlName="firstName"/>
+                <label for="firstName">firstName</label>
+            </p-floatLabel>
+        </div>
+        @if(frmUser.controls['firstName'].touched && frmUser.controls['firstName'].errors){
+            <small class="card flex justify-content-center">firstName is required</small>
+           
+        }
+        <br/>
+        <br/>
+        <br/>
+        <div class="card flex justify-content-center">
+            <p-floatLabel>
+                <input pInputText id="lastName" [(ngModel)]="value1" formControlName="lastName"/>
+                <label for="lastName">lastName</label>
+            </p-floatLabel>
+            
+        </div>
+        @if(frmUser.controls['lastName'].touched && frmUser.controls['lastName'].errors){
+            <small class="card flex justify-content-center">lastName is required</small>
+           
+        }
+        <br/>
+        <br/>
+        <br/>
+        <div class="card flex justify-content-center">
+            <p-floatLabel>
+                <input pInputText id="address" [(ngModel)]="value3" formControlName="address"/>
+                <label for="address">address</label>
+            </p-floatLabel></div>
+            @if(frmUser.controls['address'].touched && frmUser.controls['address'].errors){
+                <small class="card flex justify-content-center">address is required</small>
+               
+            }
+        
+        <br/>
+        <br/>
+        <br/>
+        
+        <div class="card flex justify-content-center">
+            <p-floatLabel>
+                <p-inputMask  
+                id="phone"
+                formControlName="phone"
+                mask="(999) 999-9999" 
+                [(ngModel)]="value5" 
+                placeholder="(999) 999-9999" />
+                <label for="phone">phone</label>
+            </p-floatLabel>
+           
+        </div>
+           @if(frmUser.controls['phone'].touched && frmUser.controls['phone'].errors){
+            <small class="card flex justify-content-center">phone is required</small>
+           
+        }
+        
+       
+    
+    <br/>
+    <br/>
+    <br/>
+    
+    <div class="card flex justify-content-center">
+    <p-button (click)="register()" [disabled]="!frmUser.valid">save</p-button>
+</div>
+</form>
+

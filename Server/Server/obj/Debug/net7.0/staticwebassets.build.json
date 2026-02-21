@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "9w27bVpMi5TygnNfm9upxhN4Qn/oW5IO/04/q6YqCWQ=",
+  "Source": "Server",
+  "BasePath": "_content/Server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Server\\wwwroot",
+      "Source": "Server",
+      "ContentRoot": "C:\\Users\\USER\\Desktop\\project\\Server\\Server\\Server\\wwwroot\\",
+      "BasePath": "_content/Server",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}

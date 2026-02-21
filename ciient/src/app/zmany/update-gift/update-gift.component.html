@@ -1,0 +1,40 @@
+
+
+@if(flag){
+    <form [formGroup]="frmGift">
+        <!-- <label for="name">Id</label>
+        <input type="text" pInputText id="id"  formControlName="id" />
+        @if(frmGift.controls['id'].touched && frmGift.controls['id'].errors){
+        
+         <small *ngIf="frmGift.controls['id'].touched && frmGift.controls['id'].errors['required']">Id is required</small>
+         <small *ngIf="frmGift.controls['id'].touched && frmGift.controls['id'].errors['unique']">{{frmGift.controls['id'].errors['unique']}}</small>
+         }
+        <br/>
+        <br/> -->
+
+    <label for="name">Name</label>
+    <input type="text" pInputText id="name"  formControlName="name"/>
+    @if(frmGift.controls['name'].touched && frmGift.controls['name'].errors){
+        <small *ngIf="frmGift.controls['name'].touched && frmGift.controls['name'].errors['required']">Name is required</small>
+        <small *ngIf="frmGift.controls['name'].touched && frmGift.controls['name'].errors['unique']">{{frmGift.controls['name'].errors['unique']}}</small>
+       
+    }
+    <br/>
+    <br/>
+    <label for="name">donor</label>
+    <input type="text" pInputText id="donor"  formControlName="donor" />
+    @if(frmGift.controls['donor'].touched && frmGift.controls['donor'].errors){
+        <small >donor is required</small>
+       
+    }
+    <br/>
+    <br/>
+    <label for="name">price</label>
+    <input type="text" pInputText id="price"  formControlName="price" />
+    @if(frmGift.controls['price'].touched && frmGift.controls['price'].errors){
+        <small >price is required.</small>
+       
+    }
+    <button (click)="UpdateGift()" [disabled]="!frmGift.valid">save</button>
+</form>
+}

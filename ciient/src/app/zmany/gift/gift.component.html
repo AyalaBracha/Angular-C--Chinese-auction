@@ -1,0 +1,32 @@
+<p>gift works!</p>
+<app-add-gift></app-add-gift>
+<table>
+    <thead>
+        <tr>
+          
+            <th>id</th>
+            <th>name</th>
+            <th>donor</th>
+            <th> price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for( g of listGift; track $index){
+            <tr [class.bg-grey]="$index % 2 == 0">
+              
+                <td>{{g.id}}</td>
+                <td>{{g.name}}</td>
+                <td>{{g.donor}}</td>
+                <td>{{g.price}}</td>
+                <button (click)="deleteGift(g.id)">delete</button>
+                <button (click)="setFlag($index)">update</button>
+                @if(flag && $index==index){
+                    <app-update-gift [id]="g.id" [flag]="flag" [gift]="gift"></app-update-gift> 
+                }
+            </tr>
+        }
+    </tbody>
+    
+</table>
+
+

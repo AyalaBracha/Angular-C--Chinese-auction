@@ -1,0 +1,86 @@
+<p>cradit-card works!</p>
+<form [formGroup]="frmpay">
+        
+    <br/>
+    <br/>
+    <br/>
+    
+<h2 class="card flex justify-content-center">Credit card</h2>
+<br/>
+<br/>
+<div class="card flex justify-content-center">
+    <p-floatLabel>
+        <p-inputMask
+        
+        formControlName="number"
+        id="number" 
+        mask="9999 9999 9999 9999" 
+        [(ngModel)]="value7" 
+        placeholder="9999 9999 9999 9999" />
+        <label for="number">card number</label>
+    </p-floatLabel>
+   
+</div>
+   @if(frmpay.controls['number'].touched && frmpay.controls['number'].errors){
+    <small class="card flex justify-content-center">number is required</small>
+   
+}
+<br/>
+<br/>
+<br/>
+
+<div class="card flex justify-content-center">
+<p-floatLabel>
+    <!-- <p-inputMask 
+    formControlName="date"
+    id="date"
+    [(ngModel)]="value6" 
+    mask="99/99" 
+    placeholder="99/99" 
+    slotChar="mm/yy"/> -->
+    <p-calendar 
+    [minDate]="minDate" 
+     formControlName="date"
+     id="date"
+    [(ngModel)]="date" 
+    view="month" 
+    dateFormat="mm/y" 
+    [readonlyInput]="true" />
+
+    <label for="date">date</label>
+</p-floatLabel>
+
+</div>
+@if(frmpay.controls['date'].touched && frmpay.controls['date'].errors){
+<small class="card flex justify-content-center">date is required</small>
+
+}
+
+<br/>
+<br/>
+<br/>
+<div class="card flex justify-content-center">
+    <p-floatLabel>
+        <p-inputMask
+        formControlName="code"
+        id="code" 
+        mask="9 9 9" 
+        [(ngModel)]="value8" 
+        placeholder="999"  />
+        <label for="cvv">cvv</label>
+    </p-floatLabel>
+   
+</div>
+   @if(frmpay.controls['code'].touched && frmpay.controls['code'].errors){
+    <small class="card flex justify-content-center">code is required</small>
+   
+}
+
+<br/>
+<br/>
+<br/>
+<div class="card flex justify-content-center">
+<p-button (click)="send()" [disabled]="!frmpay.valid">save</p-button>
+</div>
+</form>
+
